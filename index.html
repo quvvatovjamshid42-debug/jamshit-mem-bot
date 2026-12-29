@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VortexDev — Shaxsiy Portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#top" class="logo">Vortex<span>Dev</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#skills">Ko'nikmalar</a></li>
+                <li><a href="#projects">Loyihalar</a></li>
+                <li><a href="#contact">Bog'lanish</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="themeBtn" class="theme-btn" type="button" title="Mavzuni o'zgartirish">☀️</button>
+                <button id="menuBtn" class="menu-btn" type="button" aria-label="Menyu">☰</button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero">
+            <div class="profile-box">
+                <button type="button" class="profile-wrapper" id="openProfileModal" title="Rasmni kattalashtirish">
+                    <img src="./image.png" alt="Profil rasmi" class="profile-img" id="profileImg">
+                    <span class="profile-fallback" id="profileFallback" aria-hidden="true">VD</span>
+                </button>
+                <label for="uploadPhoto" class="upload-btn">📷 Rasm tanlash</label>
+                <input type="file" id="uploadPhoto" accept="image/*" hidden>
+            </div>
+
+            <h1>Salom, men <span id="typingText"></span></h1>
+            <p>Python, Telegram botlar, web va AI loyihalar. YouTube: Vortex Play.</p>
+
+            <div class="stats-bar">
+                <a href="#projects" class="stat-pill"><strong>4+</strong> Loyiha</a>
+                <a href="#skills" class="stat-pill"><strong>aiogram</strong> Botlar</a>
+                <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer" class="stat-pill"><strong>Vortex Play</strong> Channel</a>
+                <a href="#contact" class="stat-pill"><strong>Englify</strong> English</a>
+            </div>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">Loyihalar</a>
+                <a href="#contact" class="btn btn-outline">Bog'lanish</a>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2 class="section-title">Ko'nikmalar</h2>
+            <div class="skills-grid">
+                <a href="#projects" class="skill-card" data-filter-go="python">
+                    <div class="skill-icon">🐍</div>
+                    <h3>Python & Botlar</h3>
+                    <span class="card-hint">aiogram · Gemini API →</span>
+                </a>
+                <a href="#projects" class="skill-card" data-filter-go="web">
+                    <div class="skill-icon">💻</div>
+                    <h3>Web</h3>
+                    <span class="card-hint">HTML · CSS · JS →</span>
+                </a>
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="skill-card">
+                    <div class="skill-icon">⚙️</div>
+                    <h3>C++ & IT Live</h3>
+                    <span class="card-hint">GitHub →</span>
+                </a>
+                <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer" class="skill-card">
+                    <div class="skill-icon">🎬</div>
+                    <h3>CapCut & DLS 25</h3>
+                    <span class="card-hint">YouTube →</span>
+                </a>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2 class="section-title">Loyihalar</h2>
+
+            <div class="filter-buttons">
+                <button type="button" class="filter-btn active" data-filter="all">Barchasi</button>
+                <button type="button" class="filter-btn" data-filter="web">Web</button>
+                <button type="button" class="filter-btn" data-filter="python">Python & AI</button>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card" data-category="python">
+                    <div>
+                        <h3>Telegram Botlar</h3>
+                        <div class="tags">
+                            <span class="tag">aiogram</span>
+                            <span class="tag">GitHub</span>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn">O'tish →</a>
+                        <button type="button" class="btn btn-outline open-modal-btn" data-project="bots">Info</button>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="web">
+                    <div>
+                        <h3>DLS Database & AI Scout</h3>
+                        <div class="tags">
+                            <span class="tag">DLS 16–25</span>
+                            <span class="tag">JS</span>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn">O'tish →</a>
+                        <button type="button" class="btn btn-outline open-modal-btn" data-project="dls">Info</button>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="web">
+                    <div>
+                        <h3>LoadPing</h3>
+                        <div class="tags">
+                            <span class="tag">Leaflet</span>
+                            <span class="tag">OSM</span>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn">O'tish →</a>
+                        <button type="button" class="btn btn-outline open-modal-btn" data-project="loadping">Info</button>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="python">
+                    <div>
+                        <h3>Jarvis AI</h3>
+                        <div class="tags">
+                            <span class="tag">Gemini API</span>
+                            <span class="tag">TTS</span>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn">O'tish →</a>
+                        <button type="button" class="btn btn-outline open-modal-btn" data-project="jarvis">Info</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2 class="section-title">Bog'lanish</h2>
+            <div class="contact-box">
+                <form class="quick-form" id="quickForm">
+                    <input type="text" id="quickMsg" placeholder="Qisqa xabar yozing..." required>
+                    <button type="submit" class="btn">Yuborish</button>
+                </form>
+                <div class="contact-links">
+                    <a href="https://t.me/" target="_blank" rel="noopener noreferrer" class="btn">Telegram</a>
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn">GitHub</a>
+                    <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer" class="btn">YouTube</a>
+                    <button type="button" class="btn btn-outline" id="copyContactBtn">Linkni nusxalash</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="infoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-content">
+            <button type="button" class="close-modal" id="closeModal" aria-label="Yopish">&times;</button>
+            <div id="modalPreview" class="modal-preview" hidden></div>
+            <h2 id="modalTitle">Sarlavha</h2>
+            <p id="modalDesc">Tavsif...</p>
+            <ul id="modalList" class="modal-list"></ul>
+            <div class="modal-actions">
+                <a href="#" id="modalLink" target="_blank" rel="noopener noreferrer" class="btn">Ochish →</a>
+                <button type="button" class="btn btn-outline" id="copyModalLinkBtn">Nusxalash</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <footer>
+        <p>&copy; <span id="year"></span> VortexDev</p>
+    </footer>
+
+    <script src="./app.js"></script>
+</body>
+</html>
